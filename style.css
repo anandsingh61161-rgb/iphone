@@ -1,0 +1,443 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+   text-transform: capitalize;
+
+}
+
+.box {
+    height: 70px;
+    background-color: rgba(44, 42, 42, 0.89);
+    color: aliceblue;
+    text-transform: capitalize;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    font-size: 20px;
+}
+
+.box1 {
+    height: 80%;
+    width: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    font-weight: bold;
+    color: #554f4f;
+    justify-content: center;
+    background-image: url(https://www.apple.com/v/home/a/images/heroes/iphone-family/hero_iphone_family__fuz5j2v5xx6y_largetall_2x.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 15px;
+}
+
+.box1 h1 {
+    font-weight: bold;
+    font-size: 50px;
+    font-weight: 500;
+}
+
+.box1 h4 {
+    font-size: 22px;
+
+    font-weight: 400;
+    margin-top: 20px;
+    font-size: 30px;
+    justify-content: center;
+}
+
+.box1 button {
+    padding: 10px 20px;
+    margin-top: 15px;
+    border-radius: 50px;
+    border: 2px solid royalblue;
+    background-color: royalblue;
+    color: rgb(243, 242, 242);
+}
+#st-1{
+    color: blue;
+    background-color: aliceblue;
+}
+#st-1:hover{
+   color: aliceblue;
+   background-color: blue;
+}
+.button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+#step2 {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    padding-top: 70px;
+    height: 100%;
+    width: 100%;
+    text-transform: capitalize;
+    font-weight: bold;
+    font-style: oblique;
+    background-image: url(https://www.apple.com/v/home/a/images/heroes/macbook-neo/hero_macbook_neo__gnm3snkti4a6_large.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+#step2 h1 {
+    font-size: 60px;
+}
+
+#step2 h6 {
+    font-size: 25px;
+}
+
+#a {
+    margin-top: 20px;
+    display: flex;
+    gap: 30px;
+
+
+    text-align: center;
+    justify-content: center;
+}
+
+#a .an {
+    border-radius: 20px;
+    border: 2px;
+    padding: 10px 20px;
+    background-color: blue;
+}
+
+#a .ann {
+    border-radius: 20px;
+    border: 2px;
+    padding: 10px 20px;
+    color: rgb(1, 1, 17);
+    border: 1px solid blue;
+
+}
+.ann:hover{
+    color: #f5f1f1;
+    background-color: blue;
+
+}
+.sec-2a span{
+    color: red;
+}
+
+.sec-2 {
+    height: 100vh;
+    width: 100%;
+    padding: 20px;
+    background-image: url(https://www.apple.com/v/home/a/images/heroes/ipad-air-m4/hero_ipad_air_m4__ew8k92mk1w6e_large.jpg);
+    background-position: center;
+    background-size: cover;
+
+
+}
+
+.sec-2a {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.btn-1 {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+
+
+}
+
+.btn-1 button {
+    padding: 5px 10px;
+    background-color: rgb(224, 229, 230);
+    border-radius: 10px;
+}
+
+#first-btn {
+    background-color: rgb(28, 9, 199);
+}
+#sec-2-btn:hover{
+    color: #f5f1f1;
+    background-color: blue;
+    
+}
+
+.sec-3 {
+    width: 100%;
+    height: 100vh;
+
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.left-sec-3 {
+    width: 50%;
+    height: 100%;
+    /* background-color: pink; */
+    background-image: url('https://www.apple.com/v/home/a/images/promos/wwdc26-announce/promo_wwdc26_announce__b74q051bn5ki_medium.jpg');
+    background-size: contain;
+    background-position: top;
+
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: end;
+    gap: 20px;
+    padding-bottom: 60px;
+}
+
+.left-sec-3 h1 {
+    font-size: 20px;
+    color: rgb(129, 126, 126);
+    font-weight: 200;
+    text-align: center;
+
+
+}
+
+.left-sec-3 button {
+    padding: 10px 15px;
+    background-color: rgb(114, 114, 255);
+    color: white;
+    font-weight: lighter;
+    border: none;
+    border-radius: 10px;
+}
+
+.left-sec-3 button:hover {
+    background-color: pink;
+    color: rgb(110, 110, 245);
+}
+
+.right-sec-3 {
+    width: 50%;
+    height: 100%;
+    background-image: url(https://www.apple.com/v/home/a/images/promos/airpods-max-2/promo_airpods_max_2__bglmlnex7coi_large.jpg);
+    background-position: center;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: end;
+    padding-bottom: 50px;
+    gap: 15px;
+
+}
+
+.right-sec-3 h1 {
+    font-size: 50px;
+
+    font-weight: 10px;
+
+}
+
+.right-sec-3 h4 {
+    font-size: 20px;
+
+
+}
+
+.right-sec-3 button {
+    padding: 10px 15px;
+    background-color: rgb(114, 114, 255);
+    color: white;
+    font-weight: lighter;
+    border: none;
+    border-radius: 10px;
+
+
+}
+#buy-1{
+    color: #6d36ec;
+    background-color: #f5f1f1;
+    border: 1px solid blue;
+}
+#buy-1:hover{
+    color: black;
+    background-color: #6d36ec;
+}
+.btn {
+    display: flex;
+    gap: 20px;
+}
+
+.sec-4 {
+    width: 100%;
+    height: 100vh;
+
+  
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.left-sec-4 {
+    width: 50%;
+    height: 100%;
+    background-image: url(https://www.apple.com/v/home/a/images/promos/apple-watch-series-11/promo_apple_watch_series_11__b63hxviqvonm_large.jpg);
+    background-size: cover;
+    background-position: top;
+
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: top;
+    padding-top: 50px;
+    gap: 10px;
+    
+}
+.left-btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+#buy-3{
+    color: #6d36ec;
+    background-color: #f5f1f1;
+    border: 1px solid blue;
+}
+#buy-3:hover{
+    color: rgb(245, 242, 242);
+    background-color: #2c048a;
+}
+.right-sec-4 {
+    width: 50%;
+    height: 100%;
+    background-image: url(https://www.apple.com/v/home/a/images/promos/macbook-pro/promo_macbook_pro__e3xqrygvp9ea_large.jpg);
+background-size: cover;
+    background-position: top;
+color: white;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: top;
+    padding-top: 30px;
+    gap: 20px;
+    padding-bottom: 60px;
+}
+.right-sec-4 h1{ font-size: 50px;
+
+}
+
+.left-sec-4 button {
+    padding: 10px 15px;
+    background-color: rgb(114, 114, 255);
+    color: white;
+    font-weight: lighter;
+    border: none;
+    border-radius: 10px;
+}
+.right-sec-4 button {
+    padding: 10px 15px;
+    background-color: rgb(114, 114, 255);
+    color: white;
+    font-weight: lighter;
+    border: none;
+    border-radius: 10px;
+
+
+}
+.right-btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+#r-buy{
+    color: #170b33;
+    background-color: #f5f1f1;
+    border: 2px solid blue;
+}
+#r-buy:hover{color: #f5f1f1;
+    background-color: #2c048a;
+
+}
+.sec-5 {
+    width: 100%;
+    height: 100vh;
+
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.left-sec-5 {
+    width: 50%;
+    height: 100%;
+    background-image: url(https://www.apple.com/v/home/a/images/promos/iphone-tradein/promo_iphone_tradein__bugw15ka691e_large.jpg);
+    background-size: cover;
+    background-position: top;
+
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: top;
+    padding-top: 50px;
+    gap: 10px;
+    
+}
+.right-sec-5 {
+    width: 50%;
+    height: 100%;
+    background-image: url(https://www.apple.com/v/home/a/images/promos/apple-card/promo_apple_card__5cm7draujpey_large.jpg);
+background-size: cover;
+    background-position: top;
+color: rgb(7, 7, 7);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: top;
+    padding-top: 30px;
+    gap: 20px;
+    padding-bottom: 60px;
+}
+.left-sec-5 button{
+    background-color: blue;
+    border-radius: 10px;
+    padding: 5px;
+
+}
+.right-sec-5 button{
+    background-color: blue;
+    border-radius: 10px;
+    padding: 10px;
+}
+.btn-5{
+    display: flex;
+  align-items: center;
+  gap: 20px;
+
+}
+#l-buy{
+    color: #6d36ec;
+    background: #f5f1f1;
+    border: 1px solid blue;
+}
+#l-buy:hover{
+    color: #f5f1f1;
+    background-color: #2c048a;
+}
+/* <!-- <img src="https://www.apple.com/v/home/a/images/promos/wwdc26-announce/promo_wwdc26_announce__b74q051bn5ki_medium.jpg"
+                    alt="wwc"> -->
+
+                     <!-- <img src="https://www.apple.com/v/home/a/images/promos/airpods-max-2/promo_airpods_max_2__bglmlnex7coi_medium.jpg"
+                    alt=""> --> */
